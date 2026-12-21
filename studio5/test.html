@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<img id="test" src="" />
+<script type="module">
+  import { TEMPLATE_CATEGORIES } from './src/templates.js';
+  const t = TEMPLATE_CATEGORIES[0].items[0];
+  const svgStr = t.svg([{...t.defaultConfig[0], textShape: 'arch'}, t.defaultConfig[1], t.defaultConfig[2]], '#000000');
+  console.log(svgStr);
+  document.getElementById('test').src = `data:image/svg+xml;base64,${btoa(svgStr)}`;
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "code": "NIXON10",
+    "discountType": "Percentage",
+    "value": 10,
+    "isActive": true
+  },
+  {
+    "code": "STUDIO30",
+    "discountType": "Percentage",
+    "value": 30,
+    "isActive": true
+  },
+  {
+    "code": "FLAT50",
+    "discountType": "FixedAmount",
+    "value": 50,
+    "isActive": true
+  }
+]

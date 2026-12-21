@@ -1,0 +1,6 @@
+{
+  "name": "NIXON STUDIO®",
+  "description": "Nixon Studio Custom Apparel Store - premium custom t-shirts, hoodies, embroidery, and high-fashion streetwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

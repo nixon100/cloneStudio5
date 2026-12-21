@@ -1,0 +1,233 @@
+[
+  {
+    "id": "ns-amber-gold",
+    "name": "Amber Gold - Premium Regular Fit Essential Tee (Unisex)",
+    "category": "T-Shirts",
+    "price": 547,
+    "description": "Premium regular fit essential tee in amber gold.",
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Amber Gold"
+    ],
+    "colorHexes": {
+      "Amber Gold": "#eab308"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "colorQuantity": {
+      "Amber Gold": 100
+    },
+    "position": 0
+  },
+  {
+    "id": "ns-white-multi",
+    "name": "Premium Blank White T-Shirt (Multi-Side)",
+    "category": "T-Shirts",
+    "price": 35,
+    "description": "Pure white blank ready for multi-sided customization (front, back, left sleeve, right sleeve).",
+    "additionalInfo": "- CLOSE\n- Waterbased screenprinted logo\n- 100% Cotton\n- Made in Canada",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1583744368322-1d7d8e8b0fb0?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Core White"
+    ],
+    "colorHexes": {
+      "Core White": "#ffffff"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "colorQuantity": {
+      "Core White": 5
+    },
+    "position": 1
+  },
+  {
+    "id": "ns-01",
+    "name": "Nixon Heavyweight Hoodie",
+    "category": "Hoodies",
+    "price": 85,
+    "description": "450gsm ultra-soft French terry cotton. Boxy studio fit, robust dropped shoulders, double-lined hood with direct direct-to-garment premium styling slots.",
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colorImages": {
+      "Yellow": [
+        "/stickers/front.png",
+        "/stickers/back.png",
+        "/stickers/left.png",
+        "/stickers/right.png"
+      ],
+      "Core Black": [
+        "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=600&auto=format&fit=crop"
+      ],
+      "Acid Wash Gray": [
+        "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800&auto=format&fit=crop"
+      ],
+      "Off White": [
+        "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=600&auto=format&fit=crop"
+      ]
+    },
+    "colors": [
+      "Yellow",
+      "Core Black",
+      "Acid Wash Gray",
+      "Off White"
+    ],
+    "colorHexes": {
+      "Yellow": "#eab308",
+      "Core Black": "#111111",
+      "Acid Wash Gray": "#8c8e90",
+      "Off White": "#f5f5f0"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "colorQuantity": {
+      "Yellow": 3,
+      "Core Black": 100
+    },
+    "position": 2
+  },
+  {
+    "id": "ns-02",
+    "name": "Brutalist Graphic Tee",
+    "category": "T-Shirts",
+    "price": 45,
+    "description": "280gsm pre-shrunk heavy carded cotton with premium flat stitching, optimized for custom high-density puff printing.",
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Core Black",
+      "Vintage White",
+      "Sage Green"
+    ],
+    "colorHexes": {
+      "Core Black": "#111111",
+      "Vintage White": "#fdfbf7",
+      "Sage Green": "#8a9a86"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "position": 3
+  },
+  {
+    "id": "ns-03",
+    "name": "Studio Trucker Hat",
+    "category": "Caps",
+    "price": 35,
+    "description": "Firm foam-backed front panel, direct-to-garment embroidered emblem with custom mesh breathability side tracks.",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Solid Black",
+      "Olive Drab",
+      "Royal Blue"
+    ],
+    "colorHexes": {
+      "Solid Black": "#000000",
+      "Olive Drab": "#4b5320",
+      "Royal Blue": "#4169e1"
+    },
+    "sizes": [
+      "One Size"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "position": 4
+  },
+  {
+    "id": "ns-04",
+    "name": "Distressed Denim Studio Jacket",
+    "category": "Outerwear",
+    "price": 135,
+    "description": "Heavy Italian washed indigo denim. Built with raw, distressed edges and robust copper hardware loops across pockets.",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Vintage Indigo",
+      "Shadow Black"
+    ],
+    "colorHexes": {
+      "Vintage Indigo": "#283b5e",
+      "Shadow Black": "#1c1c1e"
+    },
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "position": 5
+  },
+  {
+    "id": "ns-05",
+    "name": "Embroidery Custom Track Pants",
+    "category": "Bottoms",
+    "price": 75,
+    "description": "Medium-weight double-faced fleece track pants with side alloy snaps, styled for premium direct pocket embroidery projects.",
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?q=80&w=600&auto=format&fit=crop"
+    ],
+    "colors": [
+      "Core Black",
+      "Forest Green",
+      "Heather Gray"
+    ],
+    "colorHexes": {
+      "Core Black": "#111111",
+      "Forest Green": "#228b22",
+      "Heather Gray": "#9ca3af"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "isCustomizable": true,
+    "position": 6
+  }
+]
